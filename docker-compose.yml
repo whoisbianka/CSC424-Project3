@@ -11,7 +11,11 @@ services:
     build: ./dotnet-api
     ports:
       - "8080:8080"
-
+  
+  dotnet-api-2:
+    build: ./dotnet-api
+    ports:
+      - "8080:8080"
   go-api:
     build: ./go-api
     ports:

@@ -15,6 +15,11 @@ services:
     ports:
       - "8080:8080"
 
+  dotnet-api-2:
+    image: ${DOCKERHUB_USERNAME}/dotnet-api-2:${IMAGE_TAG}
+    ports:
+      - "8080:8080"
+
   go-api:
     image: ${DOCKERHUB_USERNAME}/go-api:${IMAGE_TAG}
     ports:
