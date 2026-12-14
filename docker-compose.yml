@@ -14,8 +14,7 @@ services:
   
   dotnet-api-2:
     build: ./dotnet-api
-    ports:
-      - "8080:8080"
+    
   go-api:
     build: ./go-api
     ports:
@@ -27,6 +26,7 @@ services:
     depends_on:
       - frontend
       - dotnet-api
+      - dotnet-api-2
       - go-api
 networks:
   default:
