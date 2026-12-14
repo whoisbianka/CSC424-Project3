@@ -16,7 +16,7 @@ services:
       - "8080:8080"
 
   dotnet-api-2:
-    image: ${DOCKERHUB_USERNAME}/dotnet-api-2:${IMAGE_TAG}
+    image: ${DOCKERHUB_USERNAME}/dotnet-api:${IMAGE_TAG}
 
   go-api:
     image: ${DOCKERHUB_USERNAME}/go-api:${IMAGE_TAG}
